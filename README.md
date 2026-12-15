@@ -12,3 +12,13 @@ Web3 builder based in Semarang, Indonesia, building and exploring decentralized 
 ## What I Do
 
 I follow emerging Web3 ecosystems from the testnet stage, test new products and protocols, and use AI agents to streamline research and experimentation. Alongside that, I create short-form dakwah content to share beneficial reminders in a format people actually watch.
+
+## Current Focus
+
+- **Testnets and early protocols:** exploring new networks, testing features, and giving feedback before mainnet.
+- **AI agents:** using agent workflows for research, monitoring, and automation.
+- **Dakwah Shorts:** producing short-form Islamic reminders and reflections.
+
+## Connect
+
+- LinkedIn: [Achmad Mizan](https://www.linkedin.com/in/achmad-mizan)
