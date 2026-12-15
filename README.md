@@ -23,3 +23,4 @@ I follow emerging Web3 ecosystems from the testnet stage, test new products and 
 
 - LinkedIn: [Achmad Mizan](https://www.linkedin.com/in/achmad-mizan)
 - X: [@QnFAirdrop](https://x.com/QnFAirdrop)
+- Discord: `qandf201`
