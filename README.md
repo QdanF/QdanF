@@ -25,3 +25,8 @@ I follow emerging Web3 ecosystems from the testnet stage, test new products and 
 - X: [@qandfairdrop](https://x.com/qandfairdrop)
 - Discord: `qandf201`
 - Telegram: [@QdanF](https://t.me/QdanF)
+
+## Recent Research
+
+- Contributing formal Lean results to open post-quantum and verified-Ethereum research tracks.
+- A Z/2 Kogut-Susskind strong-coupling gap result was approved and merged in December 2026.
